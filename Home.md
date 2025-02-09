@@ -14,3 +14,12 @@ L'objectif de **My Box** est de proposer un outil léger et accessible pour la p
 - Développeurs souhaitant organiser leur documentation
 - Professionnels ayant besoin d'un carnet de notes numérique
 - Toute personne cherchant un gestionnaire de notes simple et efficace
+
+## 📖 Sommaire
+1. [📡 API et Extensibilité](Api.md)
+2. [🏗️ Architecture et fonctionnement](Architecture.md)
+3. [🤝 Contribuer au Projet](Contribuer.md)
+4. [❓ FAQ et Dépannage](FAQ.md)
+5. [📥 Installation et Configuration](Installation.md)
+6. [🎨 Interface Utilisateur](Interface.md)
+7. [📝 Utilisation de My Box](Utilisation.md)
