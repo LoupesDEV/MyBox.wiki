@@ -16,10 +16,10 @@ L'objectif de **My Box** est de proposer un outil léger et accessible pour la p
 - Toute personne cherchant un gestionnaire de notes simple et efficace
 
 ## 📖 Sommaire
-1. [📡 API et Extensibilité](Api.md)
-2. [🏗️ Architecture et fonctionnement](Architecture.md)
-3. [🤝 Contribuer au Projet](Contribuer.md)
-4. [❓ FAQ et Dépannage](FAQ.md)
-5. [📥 Installation et Configuration](Installation.md)
-6. [🎨 Interface Utilisateur](Interface.md)
-7. [📝 Utilisation de My Box](Utilisation.md)
+1. [📡 API et Extensibilité](https://github.com/KucoDEV/MyBox/wiki/Api)
+2. [🏗️ Architecture et fonctionnement](https://github.com/KucoDEV/MyBox/wiki/Architecture)
+3. [🤝 Contribuer au Projet](https://github.com/KucoDEV/MyBox/wiki/Contribuer)
+4. [❓ FAQ et Dépannage](https://github.com/KucoDEV/MyBox/wiki/FAQ)
+5. [📥 Installation et Configuration](https://github.com/KucoDEV/MyBox/wiki/Installation)
+6. [🎨 Interface Utilisateur](https://github.com/KucoDEV/MyBox/wiki/Interface)
+7. [📝 Utilisation de My Box](https://github.com/KucoDEV/MyBox/wiki/Utilisation)
